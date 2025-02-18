@@ -1,1 +1,11 @@
 Welcome to the Performance-Metrics wiki!
+![confusion_matrix](https://github.com/user-attachments/assets/ab39822a-3ec3-4b4b-9698-d2f19e2da4e8)
+![confusion_matrix_normalized](https://github.com/user-attachments/assets/3331c1fa-374d-47c8-821f-017c1cc54992)
+![F1_curve](https://github.com/user-attachments/assets/ba422830-801f-4103-b4f8-fe2b0024cf3d)
+![labels](https://github.com/user-attachments/assets/383c60bf-d300-4636-ae85-58dfb9c74cb5)
+![labels_correlogram](https://github.com/user-attachments/assets/95cf2233-163e-4b2f-a61f-822de51e2404)
+![P_curve](https://github.com/user-attachments/assets/8e011abe-29f4-4e7d-9726-06070547e853)
+![PR_curve](https://github.com/user-attachments/assets/5f9c9879-bd3e-4db5-85fa-72c761c08103)
+![R_curve](https://github.com/user-attachments/assets/efbeca8a-9374-4dc3-93bd-a272d91a64c8)
+[results.csv](https://github.com/user-attachments/files/18841487/results.csv)
+![results](https://github.com/user-attachments/assets/fdbbf9d1-2abc-4bce-9bae-02fae5b70056)
