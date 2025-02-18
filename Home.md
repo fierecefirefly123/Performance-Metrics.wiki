@@ -1,4 +1,4 @@
-Welcome to the Performance-Metrics wiki!
+Thep Performance metrics for student behavior detection are as follows 
 ![confusion_matrix](https://github.com/user-attachments/assets/ab39822a-3ec3-4b4b-9698-d2f19e2da4e8)
 ![confusion_matrix_normalized](https://github.com/user-attachments/assets/3331c1fa-374d-47c8-821f-017c1cc54992)
 ![F1_curve](https://github.com/user-attachments/assets/ba422830-801f-4103-b4f8-fe2b0024cf3d)
